@@ -122,7 +122,7 @@ const sampleCoupons: Coupon[] = [
 
 // AI Integration Function
 const getAIHealthInsight = async (vitals: Vital[], symptoms: string[], member: User) => {
-  const API_KEY = 'AIzaSyDaip6bX94BuBb4BuO7EVhmZrXhzpim52Y';
+  const API_KEY = 'enter your API key';
   
   try {
     // Mock AI response for demo - in production, this would call Google AI API
